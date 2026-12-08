@@ -1,6 +1,6 @@
 {
   "name": "@syncron/r2git",
-  "version": "0.2.17",
+  "version": "0.2.18",
   "description": "Project-agnostic CLI tool for R2 backup/restore in the git style",
   "repository": {
     "type": "git",
