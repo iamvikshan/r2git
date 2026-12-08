@@ -4,6 +4,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [v0.2.17] - 2026-12-08
+### :wrench: Chores
+- [`e63de8f`](https://github.com/iamvikshan/r2git/commit/e63de8f14bc76dd35cd33404289f9539bade2326) - **deps**: update bun to >=1.4.5 *(PR [#32](https://github.com/iamvikshan/r2git/pull/32) by [@renovate[bot]](https://github.com/apps/renovate))*
+- [`af660f7`](https://github.com/iamvikshan/r2git/commit/af660f7aaa490fbbe64a7d0b589fbe157f753fa7) - **deps**: update dependency @types/bun to ^1.4.5 *(PR [#34](https://github.com/iamvikshan/r2git/pull/34) by [@renovate[bot]](https://github.com/apps/renovate))*
+
+
 ## [v0.2.16] - 2026-11-27
 ### :wrench: Chores
 - [`83feef9`](https://github.com/iamvikshan/r2git/commit/83feef9838139fe1194be5d7dea12ab92e2c78a6) - **deps**: update linters and formatters *(PR [#33](https://github.com/iamvikshan/r2git/pull/33) by [@renovate[bot]](https://github.com/apps/renovate))*
@@ -147,3 +153,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 [v0.2.14]: https://github.com/iamvikshan/r2git/compare/v0.2.13...v0.2.14
 [v0.2.15]: https://github.com/iamvikshan/r2git/compare/v0.2.14...v0.2.15
 [v0.2.16]: https://github.com/iamvikshan/r2git/compare/v0.2.15...v0.2.16
+[v0.2.17]: https://github.com/iamvikshan/r2git/compare/v0.2.16...v0.2.17
