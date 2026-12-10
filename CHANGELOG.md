@@ -4,6 +4,11 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [v0.2.19] - 2026-12-10
+### :wrench: Chores
+- [`56250e1`](https://github.com/iamvikshan/r2git/commit/56250e1ab4b4a478372e8a5e85912b29e7bee0a0) - **deps**: update dependency lint-staged to ^17.7.0 *(PR [#39](https://github.com/iamvikshan/r2git/pull/39) by [@renovate[bot]](https://github.com/apps/renovate))*
+
+
 ## [v0.2.18] - 2026-12-08
 ### :wrench: Chores
 - [`14277e2`](https://github.com/iamvikshan/r2git/commit/14277e2a8f42928f282edb4e728fe665503bc6c4) - **deps**: update linters and formatters *(PR [#38](https://github.com/iamvikshan/r2git/pull/38) by [@renovate[bot]](https://github.com/apps/renovate))*
@@ -160,3 +165,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 [v0.2.16]: https://github.com/iamvikshan/r2git/compare/v0.2.15...v0.2.16
 [v0.2.17]: https://github.com/iamvikshan/r2git/compare/v0.2.16...v0.2.17
 [v0.2.18]: https://github.com/iamvikshan/r2git/compare/v0.2.17...v0.2.18
+[v0.2.19]: https://github.com/iamvikshan/r2git/compare/v0.2.18...v0.2.19
