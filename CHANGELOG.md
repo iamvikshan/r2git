@@ -4,6 +4,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [v0.2.21] - 2026-12-28
+### :wrench: Chores
+- [`80e3a31`](https://github.com/iamvikshan/r2git/commit/80e3a315adf1a8ec11dc0be5911069ba04e9fd7c) - **deps**: update softprops/action-gh-release action to v3.0.6 *(PR [#37](https://github.com/iamvikshan/r2git/pull/37) by [@renovate[bot]](https://github.com/apps/renovate))*
+- [`3583bdb`](https://github.com/iamvikshan/r2git/commit/3583bdbf7597d7faad15e4356b320ccb1105f366) - **deps**: update dependency lint-staged to ^17.7.1 *(PR [#43](https://github.com/iamvikshan/r2git/pull/43) by [@renovate[bot]](https://github.com/apps/renovate))*
+
+
 ## [v0.2.20] - 2026-12-11
 ### :wrench: Chores
 - [`2bb9281`](https://github.com/iamvikshan/r2git/commit/2bb92816318d28a57c3ee8aa3369c4bf07592641) - **deps**: update linters and formatters *(PR [#40](https://github.com/iamvikshan/r2git/pull/40) by [@renovate[bot]](https://github.com/apps/renovate))*
@@ -172,3 +178,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 [v0.2.18]: https://github.com/iamvikshan/r2git/compare/v0.2.17...v0.2.18
 [v0.2.19]: https://github.com/iamvikshan/r2git/compare/v0.2.18...v0.2.19
 [v0.2.20]: https://github.com/iamvikshan/r2git/compare/v0.2.19...v0.2.20
+[v0.2.21]: https://github.com/iamvikshan/r2git/compare/v0.2.20...v0.2.21
