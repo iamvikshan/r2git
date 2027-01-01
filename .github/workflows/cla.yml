@@ -8,6 +8,6 @@ on:
 
 jobs:
   run-cla:
-    uses: iamvikshan/.github/.github/workflows/cla.yml@main
+    uses: iamvikshan/.github/.github/workflows/cla.yml@86572dca220e776bb61253df3454b2e206bf700d # main
     secrets:
       token: ${{ secrets.GH_TOKEN }}

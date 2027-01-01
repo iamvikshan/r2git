@@ -1,6 +1,6 @@
 {
   "name": "bun",
-  "image": "ghcr.io/iamvikshan/devcontainer/bun-node:latest",
+  "image": "ghcr.io/iamvikshan/devcontainer/bun-node:latest@sha256:1a99dc85ef31e7125cd413866ce65a9205b2719b01ea5476defe1f647e047b1e",
   "runArgs": ["--network=host"],
   "forwardPorts": [20128],
   "portsAttributes": {

@@ -51,7 +51,7 @@ jobs:
       make_latest: ${{ steps.detect.outputs.make_latest }}
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v7.0.1
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           fetch-depth: 0
           token: ${{ secrets.GH_TOKEN }}
@@ -84,7 +84,7 @@ jobs:
         if:
           steps.tag_override.outputs.new_tag == '' &&
           steps.tag_from_commit.outputs.new_tag == ''
-        uses: mathieudutour/github-tag-action@v7.0.0
+        uses: mathieudutour/github-tag-action@af99e60ce8132224b8e6ebab5023449fe256ed46 # v7.0.0
         with:
           github_token: ${{ secrets.GH_TOKEN }}
           default_bump: ${{ github.event.inputs.bump_type || 'patch' }}
@@ -136,13 +136,13 @@ jobs:
       id-token: write
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v7.0.1
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           fetch-depth: 0
           token: ${{ secrets.GH_TOKEN }}
 
       - name: Setup Bun runtime and dependencies
-        uses: iamvikshan/.github/.github/actions/bun-node@main
+        uses: iamvikshan/.github/.github/actions/bun-node@86572dca220e776bb61253df3454b2e206bf700d # main
 
       - name: Build JS bundle and OS binaries
         run: bun run build
@@ -177,7 +177,7 @@ jobs:
           git push -f "$TEMP_URL" ${{ needs.prepare.outputs.new_tag }}
 
       - name: Generate release changelog
-        uses: requarks/changelog-action@v1.11.0
+        uses: requarks/changelog-action@7ce6be4c4d2233ae2a943694ca34f23aeafa1054 # v1.11.0
         with:
           token: ${{ secrets.GH_TOKEN }}
           tag: ${{ needs.prepare.outputs.new_tag }}
@@ -206,7 +206,7 @@ jobs:
         run: npm publish --provenance --access public
 
       - name: Publish GitHub Release with Archived Binaries
-        uses: softprops/action-gh-release@v3.0.6
+        uses: softprops/action-gh-release@76df9a0d4636bcedaa4271df5a97749b18adabf5 # v3.0.6
         with:
           token: ${{ secrets.GH_TOKEN }}
           tag_name: ${{ needs.prepare.outputs.new_tag }}
